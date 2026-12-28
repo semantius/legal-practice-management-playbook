@@ -1,10 +1,10 @@
 # Legal Practice Management Playbook
 
 Free Legal Practice Management playbook skill: give it to Meta Muse, Grok
-Bot or Claude Code and your agent builds it for you: Client, Matter,
-Department, Location, and more.
+Bot or Claude Code and your agent builds it for you: Clients, Matters,
+Contacts, Invoice Lines, and more.
 
-Run your whole law firm in one place, from client intake and conflict
+Run your whole law firm in one place, from new matter approval and conflict
 clearance through matters, billable time, trust accounting, and court
 deadlines. Your agent builds it as a module on
 [Semantius](https://www.semantius.com), the agent-first operational
@@ -15,22 +15,23 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Legal Practice Management module. The common setup includes Matter
-management, Time tracking, Invoicing, Billing rates, Expense tracking,
-Client payments, Trust accounting, Conflict checks, Contacts and matter
-parties, Prebill review, Write-offs and credits, Origination credit,
-Deadlines, Matter calendar, Fee arrangements, Billable hour targets,
-Standard billing codes, Trust reconciliation.
+management, Invoicing, Time tracking, Conflict checks, Deadline tracking,
+Expense tracking, Payments, Trust accounting, Billing rates, Matter parties,
+Matter calendar, Prebill review, Trust reconciliation, Invoice adjustments,
+Engagement letters, Matter teams, Court cases, Locations, Document
+templates, Origination credits, New matter approval.
 
-Common setup entities: Client, Matter, Department, Location, Matter Type,
-Timekeeper, Time Entry, Invoice, Invoice Line, Expense Entry, Billing Rate,
-Payment, Payment Allocation, Client Trust Ledger, Trust Account, Trust
-Transaction, Conflict Check, Conflict Match, Contact, Matter Party, Prebill,
-Invoice Adjustment, Origination Credit, Deadline, Matter Event, Fee
-Arrangement, Timekeeper Target, Billing Code, Trust Reconciliation.
+Common setup entities: Clients, Matters, Contacts, Invoice Lines, Invoices,
+Expenses, Time Entries, Timekeepers, Conflict Check Results, Conflict
+Checks, Matter Parties, Deadlines, Payment Allocations, Payments, Trust
+Accounts, Trust Transactions, Billing Rates, Calendar Events, Prebills,
+Trust Reconciliations, Invoice Adjustments, Engagement Letters, Matter Team
+Members, Court Cases, Courts, Judges, Locations, Document Templates,
+Origination Credits, New Matter Requests.
 
-Also available in the questionnaire: Matter teams, New matter approval, Rate
-tables, Court cases, Document templates, Electronic billing, Client intake,
-Matter documents.
+Also available in the questionnaire: Client intake, Billing codes, Retainer
+requests, File retention, Matter templates, Communication log, Court rule
+deadlines, Rate tables.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module

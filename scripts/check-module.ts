@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Legal Practice Management";
 const MODULE_SLUG = "legal-practice-management";
-const KEY_ENTITIES: string[] = ["Client","Matter","Department","Location","Matter Type","Timekeeper","Time Entry","Invoice","Invoice Line","Expense Entry","Billing Rate","Payment","Payment Allocation","Client Trust Ledger","Trust Account","Trust Transaction","Conflict Check","Conflict Match","Contact","Matter Party","Prebill","Invoice Adjustment","Origination Credit","Deadline","Matter Event","Fee Arrangement","Timekeeper Target","Billing Code","Trust Reconciliation","Matter Team Member","Matter Opening Request","Rate Table","Rate Table Line","Court","Court Case","Jurisdiction","Document Template","Matter Document","Electronic Bill Submission","Inquiry"];
+const KEY_ENTITIES: string[] = ["Clients","Matters","Contacts","Invoice Lines","Invoices","Expenses","Time Entries","Timekeepers","Conflict Check Results","Conflict Checks","Matter Parties","Deadlines","Payment Allocations","Payments","Trust Accounts","Trust Transactions","Billing Rates","Calendar Events","Prebills","Trust Reconciliations","Invoice Adjustments","Engagement Letters","Matter Team Members","Court Cases","Courts","Judges","Locations","Document Templates","Origination Credits","New Matter Requests","Leads","Billing Codes","Retainer Requests","File Dispositions","Retention Policies","Matter Template Tasks","Matter Templates","Communications","Court Rule Sets","Deadline Rules","Deadline Chains","Rate Table Rates","Rate Tables"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {
